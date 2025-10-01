@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>ENGLISH QUIZ</h1>
+    <form id="quizForm">
+      <!-- Q1 -->
+      <div class="question">1. She _____ to school every day. (Present Simple)</div>
+      <label><input type="radio" name="q1" value="a"> go</label>
+      <label><input type="radio" name="q1" value="b"> goes</label>
+      <label><input type="radio" name="q1" value="c"> gone</label>
+
+      <!-- Q2 -->
+      <div class="question">2. They _____ football yesterday. (Past Simple)</div>
+      <label><input type="radio" name="q2" value="a"> plays</label>
+      <label><input type="radio" name="q2" value="b"> played</label>
+      <label><input type="radio" name="q2" value="c"> playing</label>
+
+      <!-- Q3 -->
+      <div class="question">3. I _____ dinner now. (Present Continuous)</div>
+      <label><input type="radio" name="q3" value="a"> eat</label>
+      <label><input type="radio" name="q3" value="b"> am eating</label>
+      <label><input type="radio" name="q3" value="c"> ate</label>
+
+      <!-- Q4 -->
+      <div class="question">4. We _____ the movie tomorrow. (Future Simple)</div>
+      <label><input type="radio" name="q4" value="a"> watch</label>
+      <label><input type="radio" name="q4" value="b"> watched</label>
+      <label><input type="radio" name="q4" value="c"> will watch</label>
+
+      <!-- Q5 -->
+      <div class="question">5. He _____ in London for 5 years. (Present Perfect)</div>
+      <label><input type="radio" name="q5" value="a"> has lived</label>
+      <label><input type="radio" name="q5" value="b"> lived</label>
+      <label><input type="radio" name="q5" value="c"> lives</label>
+
+      <!-- Q6 -->
+      <div class="question">6. When I was young, I _____ play cricket. (Past Habit)</div>
+      <label><input type="radio" name="q6" value="a"> use to</label>
+      <label><input type="radio" name="q6" value="b"> used to</label>
+      <label><input type="radio" name="q6" value="c"> using</label>
+
+      <!-- Q7 -->
+      <div class="question">7. She _____ her homework before dinner yesterday. (Past Perfect)</div>
+      <label><input type="radio" name="q7" value="a"> had finished</label>
+      <label><input type="radio" name="q7" value="b"> finishes</label>
+      <label><input type="radio" name="q7" value="c"> finish</label>
+
+      <!-- Q8 -->
+      <div class="question">8. By next year, I _____ in college. (Future Perfect)</div>
+      <label><input type="radio" name="q8" value="a"> will study</label>
+      <label><input type="radio" name="q8" value="b"> will have studied</label>
+      <label><input type="radio" name="q8" value="c"> studied</label>
+
+      <!-- Q9 -->
+      <div class="question">9. Right now, they _____ TV. (Present Continuous)</div>
+      <label><input type="radio" name="q9" value="a"> are watching</label>
+      <label><input type="radio" name="q9" value="b"> watched</label>
+      <label><input type="radio" name="q9" value="c"> watches</label>
+
+      <!-- Q10 -->
+      <div class="question">10. She said she _____ the book already. (Past Perfect)</div>
+      <label><input type="radio" name="q10" value="a"> read</label>
+      <label><input type="radio" name="q10" value="b"> had read</label>
+      <label><input type="radio" name="q10" value="c"> reads</label>
+
+      <button type="button" onclick="checkAnswers()">Submit Quiz</button>
+    </form>
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
